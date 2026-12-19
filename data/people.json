@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Adaeze Okonkwo",
+    "role": "Principal Investigator",
+    "start_year": 2019,
+    "email": "adaeze.okonkwo@nit.edu",
+    "research_topic": "Retrieval-Augmented Generation"
+  },
+  {
+    "name": "Mateo Silva",
+    "role": "Postdoctoral Researcher",
+    "start_year": 2023,
+    "email": "mateo.silva@nit.edu",
+    "research_topic": "Multimodal Reasoning"
+  },
+  {
+    "name": "Yusuf Demir",
+    "role": "Postdoctoral Researcher",
+    "start_year": 2024,
+    "email": "yusuf.demir@nit.edu",
+    "research_topic": "Trustworthy Machine Learning"
+  },
+  {
+    "name": "Hannah Lieu",
+    "role": "PhD Student",
+    "start_year": 2022,
+    "email": "hannah.lieu@nit.edu",
+    "research_topic": "Efficient Natural Language Processing"
+  },
+  {
+    "name": "Priya Raghavan",
+    "role": "PhD Student",
+    "start_year": 2024,
+    "email": "priya.raghavan@nit.edu",
+    "research_topic": "Retrieval-Augmented Generation"
+  },
+  {
+    "name": "Tomás Beckett",
+    "role": "Visiting Scholar",
+    "start_year": 2025,
+    "email": "tomas.beckett@nit.edu",
+    "research_topic": "Speech Translation"
+  }
+]
