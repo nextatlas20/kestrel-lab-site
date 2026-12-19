@@ -1,6 +1,6 @@
 # Kestrel Intelligence Lab
 
-The Kestrel Intelligence Lab is a research group at the Northbridge Institute of Technology. It was founded in 2019 and is directed by Adaeze Okonkwo, Associate Professor of Computer Science.
+The Kestrel Intelligence Lab is a research group at the Northbridge Institute of Technology. It was founded in 2019. Its director is Adaeze Okonkwo, Associate Professor of Computer Science.
 
 ## Research Areas
 
